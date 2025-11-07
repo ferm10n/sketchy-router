@@ -2,13 +2,13 @@ I got this router (NETGEAR Nighthawk AC1750 R6700v3) from my friend who got it f
 
 I gave it the classic 30sec reset -> 30sec powered off with reset held -> 30sec on while reset is still held. I noticed there was an LED startup sequence that seemed to be looping every couple of seconds.
 
-Then I connected to it and went to configure it on its admin site, which is when it got really weird. There'd be a message that flashed briefly about ensuring JavaScript is enabled but then it goes away and I'm left with a blank page.
+I did not connect it to my modem or anything like that, just connected to its WIFI. I went to configure it on its admin page, which is when it got really weird. There'd be a message that flashed briefly about ensuring JavaScript is enabled but then it goes away and I'm left with a blank page.
 
 I took a look at the page source via devtools and that's when things got freaky. I saw it was intensely obfuscated, and also had a image tracking beacon. I've never seen anything like this on a router's page, but then again I haven't seen the source of many router pages.
 
 So my primary question is: **is this normal?** I've included the original file as `sketchy_router_page.html`
 
-Out of curiosity I showed this to Claude and asked its opinion and if it could deobfuscate it. I have included it's analysis. I understand that I might have fed into it suspecting it's malicious, and I can *imagine* a valid use case where you'd want security through obscurity...but I've never seen this stuff on non-malicious stuff, so....
+Out of curiosity I showed this to Claude and asked its opinion and if it could deobfuscate it. I have included it's analysis. I understand that I might have fed into it suspecting it's malicious, and I can *imagine* a valid use case where you'd want security through obscurity...but I've never seen this stuff at this level on something non-malicious, sooooo...
 
 I'm not a security guy so I don't know how (or have the time to dig deep enough) whether these claims are true, but here's what it had to say in addition to the `deobfuscated-*` files it produced:
 
